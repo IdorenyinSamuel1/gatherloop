@@ -9,7 +9,7 @@
 
 | Document control | Detail |
 | --- | --- |
-| Repository | `https://github.com/IdorenyinSamuel1/gatherloop.git` |
+| Repository | `https://github.com/Omolalomi/gatherloop.git` |
 | Branch | `main` (tracks `origin/main`) |
 | Application commit reviewed | `7d147b230f46194d84ea3f3ec60fd34be4683385` — “final commit”, 25 November 2026 |
 | Deployment target | Azure Blob Static Website Hosting, subject to formal Stage 2 approval |
@@ -26,7 +26,7 @@ items and corrects the two remaining documentation gaps in the original report.
 **What is now confirmed:**
 
 - The application source is committed and pushed to
-  `https://github.com/IdorenyinSamuel1/gatherloop.git` on `main` at commit
+  `https://github.com/Omolalomi/gatherloop.git` on `main` at commit
   `7d147b2`.
 - A clean dependency installation (`npm ci`) completed successfully (63 packages).
 - A production build (`npm run build`) completed successfully (41 modules).
@@ -184,8 +184,8 @@ Supporting raw evidence: `evidence/clean-install-output.txt`,
 ## 7. Source and repository evidence
 
 ```text
-origin  https://github.com/IdorenyinSamuel1/gatherloop.git (fetch)
-origin  https://github.com/IdorenyinSamuel1/gatherloop.git (push)
+origin  https://github.com/Omolalomi/gatherloop.git (fetch)
+origin  https://github.com/Omolalomi/gatherloop.git (push)
 main
 ## main...origin/main
 COMMIT 7d147b230f46194d84ea3f3ec60fd34be4683385
@@ -260,7 +260,7 @@ Tested against the production preview (`dist/`) at `http://localhost:4175/`.
 
 ## 11. Stage 5 deployment handover
 
-- **Source:** `https://github.com/IdorenyinSamuel1/gatherloop.git`, branch `main`,
+- **Source:** `https://github.com/Omolalomi/gatherloop.git`, branch `main`,
   application commit `7d147b2` (plus the evidence commit still to be created).
 - **Project root / entry document:** `index.html`.
 - **Build commands:** `npm ci` then `npm run build` (Node.js 18+; tested on Node 26.5.0).
