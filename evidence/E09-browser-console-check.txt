@@ -1,0 +1,32 @@
+E09 — Browser console and functional check
+Date: 2 December 2026
+Target: production preview at http://localhost:4175/ (served from dist/ via `npm run preview`)
+
+CONSOLE RESULT
+- Console errors: none
+- Uncaught exceptions: none
+
+PAGE RESULT
+- Title: GatherLoop Conference | Details to be confirmed
+- H1: GatherLoop Conference
+- Sections: home, about, speakers, schedule, tickets, contact
+- Speaker cards: 4 (all placeholder)
+- Schedule rows: 6 (all indicative / pending approval)
+- Ticket cards: 3 (all price TBC)
+- Placeholder badges: 11
+- Images: 2/2 loaded (logo mark)
+- Broken local links: none
+
+FUNCTIONAL RESULT
+- Nav link "Tickets" clicked -> location.hash = #tickets; page scrolled = true
+- Registration button clicked -> status notice: "Registration is not open on this website. GatherLoop must supply an approved ticket link before launch."
+- 404 page: title "Page not found | GatherLoop Conference"; heading "This page could not be found"; home link "./"
+
+MOBILE RESULT (390 px iframe viewport)
+- viewport width: 390
+- menu toggle: visible (block)
+- desktop nav: hidden (none)
+- horizontal overflow: false
+- ticket grid: single column (334.667px)
+- menu open: aria-expanded="true", mobile nav visible
+- selecting "Schedule": hash = #schedule, menu closed, aria-expanded="false"

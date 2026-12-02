@@ -1,0 +1,11 @@
+﻿v26.5.0
+11.17.0
+git version 2.55.0.windows.3
+
+
+OsName         : Microsoft Windows 11 Pro
+OsVersion      : 10.0.22000
+OsArchitecture : 64-bit
+
+
+

@@ -9,9 +9,10 @@ Prepared for the teammate responsible for Stage 2 infrastructure and deployment.
 - **React entry file:** `src/main.jsx`
 - **Built entry file:** `dist/index.html`
 - **Required error page:** `dist/404.html` (source: `public/404.html`)
-- **GitHub repository and branch:** Not yet supplied. The website owner will
-  commit and push the work. A local Git repository has been initialised on branch
-  `main` with no commits; no remote is configured and no push was made at this stage.
+- **GitHub repository:** `https://github.com/IdorenyinSamuel1/gatherloop.git`
+- **Branch:** `main`
+- **Latest commit at review:** `7d147b230f46194d84ea3f3ec60fd34be4683385`
+  (`final commit`, 25 November 2026). The branch tracks `origin/main`.
 
 ## 2. Architecture position
 
@@ -87,9 +88,17 @@ All public copy is centralised in `src/data/content.js` for quick replacement.
   infrastructure team, not implemented here.
 - Default endpoint and HTTPS behaviour remain open decisions.
 
-## 8. Evidence expected in later stages
+## 8. Evidence status
 
-The following are **not** produced at this stage and must be captured later:
+Local Stage 3 evidence is available in this repository:
+
+- `STAGE-3-REVIEW-RESPONSE.md` — formal response to the Stage 3 review.
+- `TESTING.md` — build, navigation, mobile, registration-notice, 404 and console checks.
+- `screenshots/E01–E06` — desktop, mobile, navigation and placeholder captures.
+- `evidence/E07–E10` — build, dist, browser and repository output.
+- `dist/` build output (generated, not committed) containing `index.html` and `404.html`.
+
+Still required in later stages:
 
 - Azure provisioning and static website configuration evidence.
 - Successful GitHub Actions / OIDC workflow run after a push to `main`.

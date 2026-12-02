@@ -4,17 +4,21 @@ A single-page, static conference promotion website for **GatherLoop**, built wit
 **React 18**, **Vite**, and plain **JavaScript** (no TypeScript). There is no backend,
 database, payment integration, or server-side code.
 
-> **Status:** Stage 2 handover under review. The site is intentionally
-> hosting-agnostic: `npm run build` produces a plain `dist/` folder of HTML, CSS,
+> **Status:** Stage 3 implementation evidence prepared. The Stage 2 architecture
+> recommendation (Azure Blob Static Website Hosting) is still pending formal
+> approval. `npm run build` produces a plain `dist/` folder of HTML, CSS,
 > JavaScript and one small SVG. No hosting service, infrastructure or deployment
 > workflow is configured in this repository.
 
 ## Purpose
 
 The site communicates conference information and routes visitors to ticket
-information. It is designed to stay simple to maintain and cheap to host: a burst
-of morning traffic is handled by whatever static hosting the team selects in
-Stage 2, with no application server to manage.
+information. It is a static frontend designed for the agreed Azure static-hosting
+target, with portable source code. Static hosting removes the need to maintain an
+application server, but capacity and performance still depend on hosting
+configuration, request pattern, asset sizes and any edge/CDN setup. No load test
+has been performed. Storage, requests, data transfer and optional edge services
+may incur charges.
 
 ## For the founder (plain English)
 
@@ -33,7 +37,8 @@ formal Team Lead approval. This website is compatible with that recommendation:
 
 - `npm run build` produces static `index.html`, `404.html`, CSS and JavaScript in `dist/`.
 - No server-side code, database, environment variables or secrets are used.
-- `base: './'` in `vite.config.js` keeps asset paths portable for the `$web` container.
+- `base: './'` in `vite.config.js` uses relative asset paths for the `$web`
+  container; this must still be verified on the deployed Azure endpoint in Stage 5.
 - No Azure resources, Linux VM, Nginx, custom domain, or GitHub Actions workflow
   are created in this stage.
 
@@ -64,7 +69,10 @@ gatherloop-website/
 ├── public/
 │   ├── 404.html            # Static error page copied into dist/
 │   └── gatherloop-mark.svg # Small inline-friendly logo/favicon
-├── screenshots/            # Desktop and mobile verification captures
+├── screenshots/            # E01–E06 desktop/mobile verification captures
+├── evidence/               # E07–E10 build, dist, console and repository evidence
+├── TESTING.md              # Verification record
+├── STAGE-3-REVIEW-RESPONSE.md # Formal response to the Stage 3 review
 ├── HANDOVER.md             # Notes for the deployment teammate
 └── .gitignore
 ```

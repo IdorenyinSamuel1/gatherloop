@@ -1,0 +1,41 @@
+﻿origin	https://github.com/IdorenyinSamuel1/gatherloop.git (fetch)
+origin	https://github.com/IdorenyinSamuel1/gatherloop.git (push)
+## main...origin/main
+ M HANDOVER.md
+ M README.md
+?? STAGE-3-REVIEW-RESPONSE.md
+?? TESTING.md
+?? evidence/
+?? screenshots/E01-desktop-homepage.png
+?? screenshots/E02-desktop-page-sections.png
+?? screenshots/E03-mobile-homepage.png
+?? screenshots/E04-mobile-page-sections.png
+?? screenshots/E05-navigation-test.png
+?? screenshots/E06-placeholder-content.png
+COMMIT 7d147b230f46194d84ea3f3ec60fd34be4683385
+DATE 2026-11-25 11:05:48 +0100
+SUBJECT final commit
+.gitignore
+HANDOVER.md
+README.md
+index.html
+npm-shrinkwrap.json
+package.json
+public/404.html
+public/gatherloop-mark.svg
+screenshots/desktop-home.jpeg
+screenshots/mobile-home.jpeg
+src/App.jsx
+src/components/About.jsx
+src/components/Contact.jsx
+src/components/Footer.jsx
+src/components/Header.jsx
+src/components/Hero.jsx
+src/components/Placeholder.jsx
+src/components/Schedule.jsx
+src/components/Speakers.jsx
+src/components/Tickets.jsx
+src/data/content.js
+src/main.jsx
+src/styles.css
+vite.config.js
